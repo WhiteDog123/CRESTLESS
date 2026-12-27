@@ -4,6 +4,8 @@
 
 쿼터뷰 픽셀 로봇 액션 게임입니다. 문장도 이름도 없는 떠돌이 기사가, 근위 병기들이 아직도 움직이는 사라진 나라의 옛 왕궁에 들어섭니다. 우리말 이름은 **무문의 기사**입니다.
 
+**[브라우저에서 바로 플레이하기](https://wooju.dev/ko/gallery/crestless/)** (PC 전용, 내려받을 것 없음)
+
 ![3웨이브에서 싸우는 기사](docs/crestless-wave3.gif)
 
 PC 브라우저에서 키보드와 마우스로 합니다. 시작 화면부터 튜토리얼, 웨이브 넷, 보스, 엔딩까지 이어집니다.
@@ -36,7 +38,7 @@ node game/tools/serve.mjs
 
 ## 소리에 대해
 
-이 저장소에는 많은 효과음과 음악의 일부 층이 빠져 있습니다. 재료로 쓴 녹음을 파일로 다시 나눠 줄 수 없기 때문입니다. 초반 웨이브와 보스전은 완성판보다 눈에 띄게 조용합니다. 자세한 것은 [CREDITS.md](CREDITS.md)에 있습니다.
+이 저장소에는 많은 효과음과 음악의 일부 층이 빠져 있습니다. 재료로 쓴 녹음을 파일로 다시 나눠 줄 수 없기 때문입니다. 초반 웨이브와 보스전은 완성판보다 눈에 띄게 조용합니다. 소리가 모두 있는 완성판은 [여기에서 바로 플레이](https://wooju.dev/ko/gallery/crestless/)할 수 있습니다. 자세한 것은 [CREDITS.md](CREDITS.md)에 있습니다.
 
 ## 코드
 
@@ -55,4 +57,4 @@ node game/tools/test.mjs
 
 코드와 들어 있는 소리는 [MIT 라이선스](LICENSE)입니다. CRESTLESS라는 이름과 로고, 캐릭터, 이야기는 포함되지 않습니다. 자세한 것은 [CREDITS.md](CREDITS.md)에 있습니다.
 
-이 게임은 AI([Claude Code](https://claude.com/claude-code))로 만들었습니다. 완성된 게임이며, 더 개발할 계획은 없습니다.
+이 게임은 AI([Claude Code](https://claude.com/claude-code))로 만들었습니다. 완성된 게임이며, 더 개발할 계획은 없습니다. 24시간 동안 만들며 배운 것은 [제작기](https://wooju.dev/ko/thoughts/crestless-in-24-hours/)에 있습니다.

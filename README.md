@@ -4,6 +4,8 @@ English | [한국어](README.ko.md) | [日本語](README.ja.md) | [简体中文]
 
 A quarter-view pixel robot action game. A wandering knight with no crest and no name enters the old palace of a vanished kingdom, where the royal guard machines are still running.
 
+**[Play it in your browser](https://wooju.dev/en/gallery/crestless/)** (PC only, nothing to download)
+
 ![The knight fighting in wave 3](docs/crestless-wave3.gif)
 
 Runs in a desktop browser with a keyboard and mouse. It goes from the title screen through a tutorial, four waves and a boss to an ending.
@@ -36,7 +38,7 @@ Then open <http://127.0.0.1:5320>. This is the development page, so it has tunin
 
 ## About the sound
 
-Many sound effects and some music layers are missing here, because their source recordings cannot be redistributed as files. The first waves and the boss fight are noticeably quieter than in the complete game. See [CREDITS.md](CREDITS.md).
+Many sound effects and some music layers are missing here, because their source recordings cannot be redistributed as files. The first waves and the boss fight are noticeably quieter than in the [complete game](https://wooju.dev/en/gallery/crestless/), which you can play in your browser. See [CREDITS.md](CREDITS.md).
 
 ## The code
 
@@ -55,4 +57,4 @@ node game/tools/test.mjs
 
 Code and the included sounds are under the [MIT License](LICENSE). The name CRESTLESS, its logo, characters and story are not included. See [CREDITS.md](CREDITS.md).
 
-This game was made with AI ([Claude Code](https://claude.com/claude-code)). It is finished, and no further development is planned.
+This game was made with AI ([Claude Code](https://claude.com/claude-code)). It is finished, and no further development is planned. Read [six things I learned making it in 24 hours](https://wooju.dev/en/thoughts/crestless-in-24-hours/).

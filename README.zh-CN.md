@@ -4,6 +4,8 @@
 
 一款斜俯视角的像素机器人动作游戏。没有纹章也没有名字的流浪骑士，踏入一座已消失王国的旧王宫，那里的近卫兵器仍在运转。
 
+**[在浏览器中直接游玩](https://wooju.dev/zh/gallery/crestless/)**（仅限 PC，无需下载）
+
 ![在第 3 波中战斗的骑士](docs/crestless-wave3.gif)
 
 在电脑浏览器中用键盘和鼠标游玩。从标题画面开始，依次是教程、四波敌人、首领战和结局。
@@ -36,7 +38,7 @@ node game/tools/serve.mjs
 
 ## 关于声音
 
-本仓库缺少许多音效和部分音乐声部，因为所用的录音素材不能以文件形式再次分发。前几波和首领战会比完整版安静得多。详见 [CREDITS.md](CREDITS.md)。
+本仓库缺少许多音效和部分音乐声部，因为所用的录音素材不能以文件形式再次分发。前几波和首领战会比完整版安静得多。声音齐全的完整版可以[在这里直接游玩](https://wooju.dev/zh/gallery/crestless/)。详见 [CREDITS.md](CREDITS.md)。
 
 ## 代码
 
@@ -55,4 +57,4 @@ node game/tools/test.mjs
 
 代码和仓库中包含的声音采用 [MIT 许可证](LICENSE)。CRESTLESS 这一名称及其标志、角色和故事不在许可范围内。详见 [CREDITS.md](CREDITS.md)。
 
-本游戏使用 AI（[Claude Code](https://claude.com/claude-code)）制作。游戏已经完成，没有继续开发的计划。
+本游戏使用 AI（[Claude Code](https://claude.com/claude-code)）制作。游戏已经完成，没有继续开发的计划。24 小时制作中学到的东西见[制作记](https://wooju.dev/zh/thoughts/crestless-in-24-hours/)。
