@@ -1,0 +1,17 @@
+:root{color-scheme:dark;--text-primary:#f1f1ee;--text-secondary:#b9b9b2;--border-accent:#6fa4f5}
+body{margin:0 auto;padding:16px;max-width:min(1360px,calc((100vh - 60px)*1.7));background:#1b1d1a;color:var(--text-primary);font:14px system-ui,sans-serif}
+button{font:inherit;padding:6px 12px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#cv{display:block;width:100%;aspect-ratio:680/400;border-radius:12px;cursor:none;outline:none;touch-action:none}
+#cv:focus-visible{box-shadow:0 0 0 2px var(--border-accent)}
+#tune{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:4px 24px;margin:12px 0}
+#tune div{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text-secondary)}
+#tune label{width:112px;flex:none}
+#tune input{flex:1;min-width:0}
+#tune output{width:52px;text-align:right;color:var(--text-primary)}
+#wave{margin:10px 0 0;color:var(--text-secondary)}
+#bad{white-space:pre-wrap;margin:0 0 12px;padding:12px 14px;border-radius:8px;background:#4a1f1c;color:#ffe3de}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+button[aria-pressed=true]{outline:2px solid var(--border-accent)}
+#cheats{margin-top:8px}#cheats button{font-size:12px;padding:4px 9px}
+#scenes{margin-top:16px;gap:16px}#scenes a{color:var(--border-accent)}

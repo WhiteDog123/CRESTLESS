@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>CRESTLESS</title>
+<link rel="stylesheet" href="style.css">
+<script src="data/index.js"></script>
+</head>
+<body>
+<h2 class="sr-only">쿼터뷰 로봇 액션 게임 화면과 수치 조절 패널</h2>
+<div id="bad" role="alert" hidden></div>
+<canvas id="cv" tabindex="0" role="img" aria-label="전투 시험장. 클릭하면 시작합니다."></canvas>
+<p id="wave"></p>
+<div id="buttons" class="row"></div>
+<div id="cheats" class="row"></div>
+<div id="tune"></div>
+<div class="row">
+<button id="send">수치 복사하기</button>
+<button id="reset">기본값으로</button>
+</div>
+<nav id="scenes" class="row" aria-label="다른 화면"></nav>
+<script type="module" src="src/boot.js"></script>
+</body>
+</html>

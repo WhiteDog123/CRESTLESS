@@ -1,0 +1,13 @@
+:root{color-scheme:dark}
+html,body{height:100%;margin:0;overflow:hidden;background:#07080f;cursor:none;user-select:none}
+html{scrollbar-gutter:auto!important}
+body{max-width:none!important}
+#cv{display:block;outline:none;touch-action:none;cursor:none}
+/* ` 키로 여닫는 치트와 소리 패널. 오른쪽 위는 게임을 띄우는 페이지의 단추 자리로 비워 둠 */
+#panel{position:fixed;left:0;top:0;bottom:0;width:min(300px,60vw);box-sizing:border-box;padding:12px;overflow-y:auto;background:rgb(12 14 24/.86);color:#f1f1ee;font:13px/1.4 system-ui,sans-serif;cursor:default}
+#panel[hidden]{display:none}
+#panel button{font:inherit;padding:4px 9px;color:inherit;background:#2b3042;border:1px solid #4a5170;border-radius:4px;cursor:pointer}
+#panel button:hover{background:#3b4260}
+#panel button[aria-pressed=true]{background:#3f69b8;border-color:#8fb6ff}
+#buttons,#cheats{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding-top:12px;border-top:1px solid #3a4058}
+#tune{display:grid;gap:8px}#tune div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}#tune label{width:42px}#tune input{flex:1;min-width:0;cursor:pointer}#tune output{width:40px;text-align:right}

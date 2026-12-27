@@ -1,0 +1,5 @@
+# 검사가 찍은 화면
+game/tests/out/
+# 공개판(tools/build.mjs 가 만듦)
+game/dist/
+node_modules/
